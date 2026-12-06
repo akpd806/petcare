@@ -48,6 +48,7 @@ bun run dev
 
 ## Структура проекта
 ```text
+petcare/
 ├── docs/
 │   ├── diagrams/
 │   │   ├── components.svg        # .SVG-файл диаграммы компонентов
